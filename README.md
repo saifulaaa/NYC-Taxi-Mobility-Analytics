@@ -45,7 +45,7 @@ Final cleaned dataset: 4,145,143 records.
 ![Executive Overview](c:\Users\Gafoo\Downloads\NYC Taxi Analytics\documentation\executive_overview.png)
 
 ### 2. Location & Demand
-![Location & Demand](c:\Users\Gafoo\Downloads\NYC Taxi Analytics\documentation\location_demand.png)
+![Location & Demand](documentation/location_demand.png.png)
 
 ### 3. Revenue & Operations
 ![Revenue & Operations](### 3. Revenue & Operations
