@@ -48,7 +48,6 @@ Final cleaned dataset: 4,145,143 records.
 ![Location & Demand](documentation/location_demand.png.png)
 
 ### 3. Revenue & Operations
-![Revenue & Operations](### 3. Revenue & Operations
 ![Revenue & Operations](documentation/1.%20revenue_operations.png.png))
 
 ### 1. Executive Overview
